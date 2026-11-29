@@ -6,7 +6,7 @@ session_start();
 require_once __DIR__ . '/config/csrf.php';
 
 if (isset($_SESSION['id_usuario'])){
-    header('Location: panel.php');
+    header('Location: empleados.php');
     exit;
 }
 
@@ -25,7 +25,7 @@ $tokenCsrf = obtenerTokenCsrf();
         <tittle>ERP9C Iniciar Sesión</tittle>
         <link rel="stylesheet" href="assets/css/estilos.css">
 
-    <body> class = "pagina-acceso"
+    <body class = "pagina-acceso">
         <main class="contenedor-login">
             <secction class="presentacion-login" aria-label="presentacion del sistema">
                 <div class="marca-login">

@@ -50,7 +50,7 @@ switch ($accion) {
 
         $nuevoToken = renovarTokenCsrf();
 
-        responderJson(0, 'Acceso permitido', ['redirigir' => 'panel.php', 'csrf_token' => $nuevoToken]);
+        responderJson(0, 'Acceso permitido', ['redirigir' => 'empleados.php', 'csrf_token' => $nuevoToken]);
 
     break;
 
